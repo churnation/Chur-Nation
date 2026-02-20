@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CHUR NATION</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: black;
+      color: white;
+    }
+    header {
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+    .hero {
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 60px;
+      margin: 0;
+    }
+    .hero p {
+      font-size: 18px;
+      max-width: 500px;
+    }
+    .btn {
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: white;
+      color: black;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+
+<header>CHUR NATION</header>
+
+<section class="hero">
+  <h1>Built Different</h1>
+  <p>Streetwear inspired by Aotearoa. Designed with purpose. Worn with pride.</p>
+  <a href="#" class="btn">Shop Now</a>
+</section>
+
+<section class="section">
+  <h2>Latest Drops</h2>
+  <p>Limited runs. No mass production. When it’s gone — it’s gone.</p>
+</section>
+
+<section class="section">
+  <h2>Our Story</h2>
+  <p>CHUR NATION represents culture, hustle, and identity. More than clothing — it's a movement.</p>
+</section>
+
+<footer>
+  © 2026 CHUR NATION
+</footer>
+
+</body>
+</html>
